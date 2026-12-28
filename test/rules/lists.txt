@@ -1,0 +1,95 @@
+# name: round, side (1: the right layout), seed of the player, passes, and what happens to it
+r1r: round 1, side 1, seed 3, passes 1500, pill 30 4, pill 129 5, pill 212 2, pill 289 7, pill 354 8
+r2l: round 2, side 0, seed 4, passes 1500, pill 30 9, pill 227 5, pill 379 1, pill 509 4, pill 768 13
+r2r: round 2, side 1, seed 5, passes 1500, pill 30 2, pill 159 5, pill 268 4, pill 370 1, pill 509 12
+r3l: round 3, side 0, seed 6, passes 1500, pill 30 11, pill 261 12, pill 420 6, pill 609 2, pill 732 13, hits 553 3
+r3r: round 3, side 1, seed 7, passes 1500, pill 30 8, pill 91 5, pill 225 2, pill 431 9, pill 671 12, hits 820 3
+r4l: round 4, side 0, seed 8, passes 1500, pill 30 4, pill 200 7, pill 375 12, pill 476 10, pill 595 5
+r4r: round 4, side 1, seed 9, passes 1500, pill 30 5, pill 250 1, pill 381 2, pill 573 12, pill 769 8
+r5l: round 5, side 0, seed 10, passes 1500, pill 30 8, pill 107 12, pill 272 6, pill 383 3, pill 605 4
+r5r: round 5, side 1, seed 11, passes 1500, pill 30 8, pill 281 5, pill 491 3, pill 633 6, pill 855 7
+r6l: round 6, side 0, seed 12, passes 1500, pill 30 4, pill 161 6, pill 416 2, pill 625 1, pill 842 13, hits 425 3
+r6r: round 6, side 1, seed 13, passes 1500, pill 30 6, pill 100 3, pill 251 5, pill 489 8, pill 570 1, hits 634 3
+r7l: round 7, side 0, seed 14, passes 1500, pill 30 1, pill 288 6, pill 514 5, pill 679 12, pill 897 3
+r7r: round 7, side 1, seed 15, passes 1500, pill 30 2, pill 164 5, pill 258 10, pill 382 4, pill 539 8
+r8l: round 8, side 0, seed 16, passes 1500, pill 30 3, pill 101 6, pill 277 10, pill 380 1, pill 533 12
+r8r: round 8, side 1, seed 17, passes 1500, pill 30 13, pill 202 6, pill 315 5, pill 483 10, pill 596 2
+r9l: round 9, side 0, seed 18, passes 1500, pill 30 1, pill 245 13, pill 315 12, pill 514 3, pill 699 10, hits 555 3
+r9r: round 9, side 1, seed 19, passes 1500, pill 30 6, pill 288 1, pill 452 2, pill 678 9, pill 789 5, hits 506 3
+r10l: round 10, side 0, seed 20, passes 1500, pill 30 4, pill 146 8, pill 313 7, pill 486 12, pill 609 1
+r10r: round 10, side 1, seed 21, passes 1500, pill 30 7, pill 99 4, pill 224 8, pill 348 12, pill 470 1
+r11l: round 11, side 0, seed 22, passes 1500, pill 30 4, pill 173 13, pill 246 7, pill 386 5, pill 590 3
+r11r: round 11, side 1, seed 23, passes 1500, pill 30 10, pill 189 7, pill 272 11, pill 442 1, pill 555 8
+r12l: round 12, side 0, seed 24, passes 1500, pill 30 3, pill 197 6, pill 392 5, pill 507 8, pill 734 12, hits 574 3
+r12r: round 12, side 1, seed 25, passes 1500, pill 30 6, pill 250 7, pill 481 8, pill 589 2, pill 660 5, hits 430 3
+r13l: round 13, side 0, seed 26, passes 1500, pill 30 13, pill 266 5, pill 488 11, pill 666 1, pill 871 3
+r13r: round 13, side 1, seed 27, passes 1500, pill 30 12, pill 144 7, pill 244 13, pill 307 4, pill 523 1
+r14l: round 14, side 0, seed 28, passes 1500, pill 30 2, pill 103 7, pill 214 12, pill 315 4, pill 546 9
+r14r: round 14, side 1, seed 29, passes 1500, pill 30 6, pill 96 9, pill 176 8, pill 244 12, pill 482 11
+r15l: round 15, side 0, seed 30, passes 1500, pill 30 2, pill 100 8, pill 252 9, pill 332 5, pill 588 3, hits 310 3
+r15r: round 15, side 1, seed 31, passes 1500, pill 30 5, pill 206 6, pill 363 2, pill 475 11, pill 614 9, hits 539 3
+r16l: round 16, side 0, seed 32, passes 1500, pill 30 13, pill 119 8, pill 337 7, pill 490 2, pill 681 10
+r16r: round 16, side 1, seed 33, passes 1500, pill 30 7, pill 253 12, pill 390 8, pill 572 2, pill 740 4
+r17l: round 17, side 0, seed 34, passes 1500, pill 30 13, pill 135 9, pill 375 3, pill 473 6, pill 616 11
+r17r: round 17, side 1, seed 35, passes 1500, pill 30 6, pill 91 5, pill 316 9, pill 455 1, pill 545 3
+r18l: round 18, side 0, seed 36, passes 1500, pill 30 2, pill 109 8, pill 302 10, pill 424 12, pill 589 9, hits 665 3
+r18r: round 18, side 1, seed 37, passes 1500, pill 30 4, pill 246 3, pill 386 11, pill 585 1, pill 764 10, hits 881 3
+r19l: round 19, side 0, seed 38, passes 1500, pill 30 5, pill 190 9, pill 286 8, pill 410 10, pill 667 11
+r19r: round 19, side 1, seed 39, passes 1500, pill 30 6, pill 111 11, pill 326 13, pill 422 3, pill 654 7
+r20l: round 20, side 0, seed 40, passes 1500, pill 30 3, pill 262 5, pill 480 6, pill 563 4, pill 642 11
+r20r: round 20, side 1, seed 41, passes 1500, pill 30 11, pill 134 3, pill 270 6, pill 335 13, pill 549 10
+r21l: round 21, side 0, seed 42, passes 1500, pill 30 9, pill 136 2, pill 345 6, pill 531 12, pill 760 3, hits 378 3
+r21r: round 21, side 1, seed 43, passes 1500, pill 30 13, pill 248 2, pill 477 3, pill 614 8, pill 850 4, hits 543 3
+r22l: round 22, side 0, seed 44, passes 1500, pill 30 8, pill 148 12, pill 398 4, pill 541 5, pill 738 6
+r22r: round 22, side 1, seed 45, passes 1500, pill 30 9, pill 170 8, pill 302 7, pill 474 13, pill 639 11
+r23l: round 23, side 0, seed 46, passes 1500, pill 30 1, pill 267 5, pill 470 3, pill 687 9, pill 840 8
+r23r: round 23, side 1, seed 47, passes 1500, pill 30 7, pill 107 10, pill 284 1, pill 505 3, pill 653 9
+r24l: round 24, side 0, seed 48, passes 1500, pill 30 13, pill 146 5, pill 369 2, pill 551 12, pill 765 8, hits 367 3
+r24r: round 24, side 1, seed 49, passes 1500, pill 30 3, pill 102 4, pill 203 2, pill 364 5, pill 572 13, hits 860 3
+r25l: round 25, side 0, seed 50, passes 1500, pill 30 12, pill 152 9, pill 252 5, pill 504 1, pill 588 13
+r25r: round 25, side 1, seed 51, passes 1500, pill 30 1, pill 105 6, pill 329 2, pill 462 11, pill 678 5
+r26l: round 26, side 0, seed 52, passes 1500, pill 30 12, pill 271 3, pill 515 13, pill 595 7, pill 798 11
+r26r: round 26, side 1, seed 53, passes 1500, pill 30 12, pill 195 1, pill 294 9, pill 409 3, pill 545 11
+r27l: round 27, side 0, seed 54, passes 1500, pill 30 9, pill 155 2, pill 346 7, pill 506 3, pill 703 10, hits 610 3
+r27r: round 27, side 1, seed 55, passes 1500, pill 30 7, pill 198 6, pill 265 3, pill 396 13, pill 629 1, hits 611 3
+r28l: round 28, side 0, seed 56, passes 1500, pill 30 13, pill 245 3, pill 308 2, pill 427 12, pill 546 11
+r28r: round 28, side 1, seed 57, passes 1500, pill 30 1, pill 277 8, pill 517 9, pill 751 3, pill 989 12
+r29l: round 29, side 0, seed 58, passes 1500, pill 30 6, pill 117 3, pill 298 9, pill 516 10, pill 667 4
+r29r: round 29, side 1, seed 59, passes 1500, pill 30 11, pill 155 7, pill 363 10, pill 592 1, pill 803 4
+r30l: round 30, side 0, seed 60, passes 1500, pill 30 13, pill 150 8, pill 290 11, pill 376 6, pill 604 2, hits 339 3
+r30r: round 30, side 1, seed 61, passes 1500, pill 30 10, pill 110 6, pill 215 9, pill 457 8, pill 528 12, hits 831 3
+r31l: round 31, side 0, seed 62, passes 1500, pill 30 9, pill 263 10, pill 341 4, pill 487 1, pill 747 11
+r31r: round 31, side 1, seed 63, passes 1500, pill 30 3, pill 220 12, pill 280 5, pill 358 2, pill 475 9
+r32l: round 32, side 0, seed 64, passes 1500, pill 30 5, pill 212 10, pill 450 1, pill 547 11, pill 661 12
+r32r: round 32, side 1, seed 65, passes 1500, pill 30 4, pill 251 12, pill 465 6, pill 628 5, pill 696 7
+r33l: round 33, side 0, seed 66, passes 1500, pill 30 7, pill 166 8, pill 369 2, pill 605 9, pill 737 10, hits 747 3
+r33r: round 33, side 1, seed 67, passes 1500, pill 30 6, pill 201 3, pill 331 4, pill 475 1, pill 728 8, hits 719 3
+r34l: round 34, side 0, seed 68, passes 1500, pill 30 6, pill 220 10, pill 302 4, pill 369 5, pill 532 12
+r34r: round 34, side 1, seed 69, passes 1500, pill 30 10, pill 112 5, pill 372 11, pill 474 3, pill 692 6
+pill1: round 3, side 1, seed 101, passes 1500, pill 20 1, pill 200 1, pill 420 1
+pill2: round 4, side 0, seed 102, passes 1500, pill 20 2, pill 200 2, pill 420 2
+pill3: round 5, side 1, seed 103, passes 1500, pill 20 3, pill 200 3, pill 420 3
+pill4: round 6, side 0, seed 104, passes 1500, pill 20 4, pill 200 4, pill 420 4
+pill5: round 7, side 1, seed 105, passes 1500, pill 20 5, pill 200 5, pill 420 5
+pill6: round 8, side 0, seed 106, passes 1500, pill 20 6, pill 200 6, pill 420 6
+pill7: round 9, side 1, seed 107, passes 1500, pill 20 7, pill 200 7, pill 420 7
+pill8: round 10, side 0, seed 108, passes 1500, pill 20 8, pill 200 8, pill 420 8
+pill9: round 11, side 1, seed 109, passes 1500, pill 20 9, pill 200 9, pill 420 9
+pill10: round 12, side 0, seed 110, passes 1500, pill 20 10, pill 200 10, pill 420 10
+pill11: round 13, side 1, seed 111, passes 1500, pill 20 11, pill 200 11, pill 420 11
+pill12: round 14, side 0, seed 112, passes 1500, pill 20 12, pill 200 12, pill 420 12
+pill13: round 15, side 1, seed 113, passes 1500, pill 20 13, pill 200 13, pill 420 13
+mystery0: round 5, side 0, seed 200, passes 1500, pill 20 13, pill 110 13, pill 200 13, pill 290 13, pill 380 13, pill 470 13
+mystery1: round 6, side 1, seed 201, passes 1500, pill 57 13, pill 147 13, pill 237 13, pill 327 13, pill 417 13, pill 507 13
+mystery2: round 7, side 0, seed 202, passes 1500, pill 94 13, pill 184 13, pill 274 13, pill 364 13, pill 454 13, pill 544 13
+mystery3: round 8, side 1, seed 203, passes 1500, pill 131 13, pill 221 13, pill 311 13, pill 401 13, pill 491 13, pill 581 13
+mystery4: round 9, side 0, seed 204, passes 1500, pill 168 13, pill 258 13, pill 348 13, pill 438 13, pill 528 13, pill 618 13
+mystery5: round 10, side 1, seed 205, passes 1500, pill 205 13, pill 295 13, pill 385 13, pill 475 13, pill 565 13, pill 655 13
+boss1: round 17, side 0, seed 31, passes 2500, hits 60 2
+boss1b: round 17, side 1, seed 37, passes 2500, pill 30 4, pill 200 13, pill 500 2
+doh0: round 34, side 0, seed 300, passes 2500, pill 5 4, hits 40 2
+doh1: round 34, side 1, seed 301, passes 2500, pill 5 13, hits 40 2
+doh2: round 34, side 0, seed 302, passes 2500, pill 5 1, hits 40 2
+doh3: round 34, side 1, seed 303, passes 2500, pill 5 5
+doh4: round 34, side 0, seed 304, passes 2500, pill 5 8
+doh5: round 34, side 1, seed 305, passes 2500, pill 5 2
