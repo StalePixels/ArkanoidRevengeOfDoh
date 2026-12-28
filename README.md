@@ -1,16 +1,24 @@
-# Arkanoid Revenge of Doh
+# Arkanoid Revenge of Doh Enhancer
 
-The bat and ball game by Imagine, 1988, as a program of its own for the ZX Spectrum Next. It has the same 34 rounds, pills, aliens and bosses, with the same rules, speed and controls. The pictures have 256 colours, everything that moves is a hardware sprite, and each video frame shows a new picture.
+A mod for the ZX Spectrum Next of the Spectrum game Arkanoid Revenge of Doh, by Imagine. The game plays as the original does. The pictures have 256 colours, everything that moves is a hardware sprite, and each video frame shows a new picture. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
-Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
+The program reads its rounds, texts, pictures and music from the original disk image, and has none of them itself. You must own the original or be allowed to use it.
 
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The loading screen"> <img src="docs/screenshots/round8.png" width="256" height="192" alt="Round 8, with many balls in play"> <img src="docs/screenshots/doh.png" width="256" height="192" alt="Round 34: Doh spits at the bat">
 
-You need the original game as `Arkanoid 2 - Revenge Of Doh.dsk`, the +3 disk. The program reads its rounds, texts, pictures and music from that file, and has none of them itself. You must own the original or be allowed to use it.
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Arkanoid Revenge of Doh Enhancer](https://spun.nextbestnetwork.com/catalogue/uteei5). On a Next with SPUN:
+
+```
+.spun get uteei5
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/uteei5/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/arkanoid_revenge_of_doh](https://www.stalepixels.com/dev/spooge/arkanoid_revenge_of_doh/).
 
 ## Play
 
-Put `ArkanoidRevengeOfDoh.nex` in a folder on the SD card and start it from the NextZXOS Browser. If the disk file is not in the same folder, the program downloads it once, over WiFi.
+Open `ArkanoidRevengeOfDoh.nex` in the NextZXOS Browser. The first run downloads the original disk image through the Next's WiFi and saves it as `Arkanoid 2 - Revenge Of Doh.dsk`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
 Any key starts a game from the high scores, and any key ends the story. Break all the bricks, then leave through the exit at either side: the next round has a layout for each. Your bat catches the pills that fall.
 
